@@ -1,0 +1,162 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf4ff;
+    text-align: center;
+    margin: 0;
+    padding: 30px;
+}
+
+h1 {
+    color: #245a8d;
+}
+
+.search-box {
+    margin: 25px 0;
+}
+
+input {
+    padding: 12px;
+    width: 220px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+button {
+    padding: 12px 20px;
+    background-color: #2878c8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.weather-info {
+    background: white;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+#cityName {
+    color: #245a8d;
+}
+
+#temperature {
+    font-size: 50px;
+    color: #2878c8;
+}
+
+#weatherCondition {
+    color: #666;
+    font-size: 18px;
+}
+.forecast {
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+.forecast h2 {
+    color: #245a8d;
+}
+
+#forecastContainer {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.weather-details {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    max-width: 500px;
+    margin: 25px auto;
+}
+
+.detail-card {
+    background: white;
+    flex: 1;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.detail-card h3 {
+    color: #245a8d;
+}
+
+.detail-card p {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2878c8;
+}
+#forecastContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.forecast-card {
+    background: #eaf4ff;
+    padding: 15px;
+    border-radius: 12px;
+    min-width: 110px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.forecast-card h3 {
+    color: #245a8d;
+    font-size: 15px;
+}
+
+.forecast-card p {
+    color: #2878c8;
+    font-weight: bold;
+}
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .weather-details {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .forecast-card {
+        min-width: 100px;
+    }
+
+    input {
+        width: 55%;
+    }
+
+    button {
+        padding: 12px;
+    }
+}
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+    color: #245a8d;
+    font-size: 14px;
+}
+#clearBtn {
+    background-color: #64748b;
+    margin-left: 5px;
+}
+
+#clearBtn:hover {
+    background-color: #475569;
+}
+button {
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: #155a9c;
+    transform: translateY(-2px);
+}

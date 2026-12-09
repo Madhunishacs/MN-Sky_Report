@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MN Sky Report - Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🌤️ MN Sky Report</h1>
+    <p>Your daily weather companion!</p>
+    <div class="search-box">
+    <input type="text" id="cityInput" placeholder="Enter city name">
+    <button id="searchBtn">Search</button>
+  <button id="clearBtn">Clear</button>
+</div>
+    <div class="weather-info">
+    <h2 id="cityName">City Name</h2>
+    <h1 id="temperature">--°C</h1>
+    <p id="weatherCondition">Weather condition</p>
+</div>
+<div class="weather-details">
+    <div class="detail-card">
+        <h3>Humidity</h3>
+        <p id="humidity">--%</p>
+    </div>
+
+    <div class="detail-card">
+        <h3>Wind Speed</h3>
+        <p id="windSpeed">-- km/h</p>
+    </div>
+</div>
+<div class="forecast">
+    <h2>5-Day Forecast</h2>
+
+    <div id="forecastContainer">
+        <p>Your 5-day forecast will appear here.</p>
+    </div>
+</div>
+<footer>
+    <p>Designed & Developed by Madhunisha CS. 💙</p>
+    <p>Built with HTML, CSS and JavaOOps</p>
+</footer>
+    <script src="script.js"></script>
+</body>
+</html>
