@@ -26,7 +26,7 @@ A simple and responsive weather dashboard that helps users check current weather
 ## 🌐 Live Demo
 
 [View Sky Report – Live Weather Dashboard]
-(https://madhunishacs.github.io/Sky_Report/)
+(https://madhunishacs.github.io/MN-Sky_Report/)
 
 ## 📡 APIs Used
 
